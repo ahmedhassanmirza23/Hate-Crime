@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hate Crime Awareness | Blackburn with Darwen</title>
+  <meta name="description" content="Understanding hate crime in our community – Blackburn with Darwen. Awareness, reporting, and support for young people." />
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span></span>StopHate BwD
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#local">Local</a></li>
+      <li><a href="#action">Resources</a></li>
+      <li><a href="#voices">Community</a></li>
+      <li><a href="#cta">Contact Us</a></li>
+      <li><a href="#cta" class="nav-cta">Report Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero"   onclick="closeMobileMenu()">Home</a>
+    <a href="#about"  onclick="closeMobileMenu()">About</a>
+    <a href="#local"  onclick="closeMobileMenu()">Local</a>
+    <a href="#action" onclick="closeMobileMenu()">Resources</a>
+    <a href="#voices" onclick="closeMobileMenu()">Community</a>
+    <a href="#cta"    onclick="closeMobileMenu()">Contact Us</a>
+    <a href="#cta"    onclick="closeMobileMenu()" style="color:var(--flamingo)">Report Now →</a>
+  </div>
+
+  <!-- ============================================================
+       SECTION 1 · HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <!-- Left: text -->
+      <div class="hero-text">
+        <span class="eyebrow">Blackburn with Darwen · Awareness Initiative</span>
+        <h1>Understanding <em>Hate Crime</em> in Our Community</h1>
+        <p>
+          Understanding hate crime in our community means understanding
+          the people it affects — neighbours, classmates, and friends
+          right here in Blackburn with Darwen.
+        </p>
+        <div class="btn-group">
+          <a href="#about"  class="btn btn-primary">Get the Facts</a>
+          <a href="#action" class="btn btn-secondary">What To Do</a>
+        </div>
+      </div>
+
+      <!-- Right: video / media placeholder -->
+      <div class="hero-media reveal-right">
+        <div class="hero-video-wrap">
+          <!-- Clickable thumbnail — opens video on YouTube (embedding disabled by channel owner) -->
+          <a href="https://www.youtube.com/watch?v=zcCbUmRlWEk"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="yt-thumb-link"
+             aria-label="Watch Hate Crime Explained on YouTube">
+            <img
+              src="https://i.ytimg.com/vi/zcCbUmRlWEk/maxresdefault.jpg"
+              alt="Hate Crime Explained – Thames Valley Police"
+              class="yt-thumb-img"
+            />
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="68" height="48">
+                <path d="M66.52 7.74A8.55 8.55 0 0 0 60.59 1.8C55.29 0 34 0 34 0S12.71 0 7.41 1.8A8.55 8.55 0 0 0 1.48 7.74C0 13.05 0 24 0 24s0 10.95 1.48 16.26a8.55 8.55 0 0 0 5.93 5.94C12.71 48 34 48 34 48s21.29 0 26.59-1.8a8.55 8.55 0 0 0 5.93-5.94C68 34.95 68 24 68 24s0-10.95-1.48-16.26z" fill="#ff0000"/>
+                <path d="M27 34l18-10-18-10v20z" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="yt-thumb-label">▶ Watch on YouTube</div>
+          </a>
+        </div>
+
+        <!-- Floating badge -->
+        <div class="hero-badge">
+          <div class="hero-badge-icon">🏘️</div>
+          <div>
+            <strong>BwD Community</strong>
+            <span>Protecting our neighbours</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Small description banner -->
+  <div class="hero-banner">
+    <p>
+      Hate crime is a criminal offence motivated by prejudice against race, religion,
+      disability, sexual orientation or transgender identity — it's happening in our area,
+      and every report makes our community safer.
+    </p>
+  </div>
+
+  <!-- ============================================================
+       SECTION 2 · ABOUT / WHAT YOU NEED TO KNOW
+  ============================================================ -->
+  <section id="about">
+    <div class="quote-block reveal">
+      <blockquote>
+        "What you need to know about hate crime."
+      </blockquote>
+      <small>About · Key Facts</small>
+    </div>
+
+    <div class="facts-grid">
+      <div class="fact-card reveal delay-1">
+        <div class="fact-card-inner">
+          <div class="fact-number">01</div>
+          <h3>What Is a Hate Crime?</h3>
+          <p>
+            A hate crime is any criminal offence committed against a person or property
+            that is motivated by hostility or prejudice based on race, religion, disability,
+            sexual orientation, or transgender identity.
+          </p>
+        </div>
+      </div>
+      <div class="fact-card reveal delay-2">
+        <div class="fact-card-inner">
+          <div class="fact-number">02</div>
+          <h3>Why It Matters</h3>
+          <p>
+            Hate crimes don't just hurt individuals — they send a threatening message
+            to entire communities. When left unreported, they escalate. Every report
+            matters and every voice counts.
+          </p>
+        </div>
+      </div>
+      <div class="fact-card reveal delay-3">
+        <div class="fact-card-inner">
+          <div class="fact-number">03</div>
+          <h3>The Impact on Victims</h3>
+          <p>
+            Beyond physical harm, victims experience long-term anxiety, depression,
+            and isolation. Young people are particularly vulnerable — awareness is
+            the first step toward prevention.
+          </p>
+        </div>
+      </div>
+      <div class="fact-card reveal delay-4">
+        <div class="fact-card-inner">
+          <div class="fact-number">04</div>
+          <h3>Three Things You Should Know</h3>
+          <p>
+            1 · Hate crime is deliberate, not accidental. &nbsp;
+            2 · It is more common than many realise. &nbsp;
+            3 · Victims have rights and support is always available.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3 · LOCAL HATE CRIME IN B&D
+  ============================================================ -->
+  <section id="local">
+    <div class="local-inner">
+      <!-- Media left -->
+      <div class="local-media reveal-left">
+        <div class="local-map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d94819.0!2d-2.5391!3d53.7498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487b5b5f3f2ca035%3A0x8571aefbbc3a3e50!2sBlackburn%20with%20Darwen!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk"
+            title="Blackburn with Darwen map"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="local-map-label">
+            <span>📍</span> Blackburn with Darwen · Lancashire
+          </div>
+        </div>
+      </div>
+      <!-- Content right -->
+      <div class="local-content reveal-right">
+        <div class="section-title">
+          <span class="eyebrow">Local · BwD Focus</span>
+          <h2>Hate Crime in <span>Blackburn with Darwen</span></h2>
+        </div>
+        <p>
+          Blackburn with Darwen is one of the most diverse towns in the North West.
+          That diversity is a strength — but it also means our community can be a
+          target for hate. Recent data shows hate crime incidents in our borough
+          are rising, and many go unreported.
+        </p>
+        <div class="local-stats">
+          <div class="local-stat">
+            <div class="stat-icon">📊</div>
+            <p>Race and religion are the most commonly recorded motivations for hate crime in BwD.</p>
+          </div>
+          <div class="local-stat">
+            <div class="stat-icon">👤</div>
+            <p>Young people aged 13–25 are disproportionately represented among victims in our area.</p>
+          </div>
+          <div class="local-stat">
+            <div class="stat-icon">🔇</div>
+            <p>An estimated 60% of hate crimes go unreported — silence allows perpetrators to continue.</p>
+          </div>
+        </div>
+        <div class="btn-group">
+          <a href="#action" class="btn btn-danger">Learn More</a>
+          <a href="#cta"    class="btn btn-secondary">Discover Resources</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contrasting banner -->
+  <div class="contrast-banner">
+    🚨 &nbsp; If you are in immediate danger, call <strong>999</strong>. 
+    For non-emergencies, report hate crime on <strong>101</strong> or via
+    <strong>True Vision</strong> online. You are not alone.
+  </div>
+
+  <!-- ============================================================
+       SECTION 4 · WHAT TO DO — ACTION
+  ============================================================ -->
+  <section id="action">
+    <div class="section-title centered reveal">
+      <span class="eyebrow">Action · What To Do</span>
+      <h2>What to DO !!</h2>
+      <p>Practical steps to take if you witness, experience, or want to report a hate crime.</p>
+    </div>
+
+    <div class="action-grid">
+      <!-- Card 1 -->
+      <div class="action-card reveal delay-1" onclick="openModal('modal1')">
+        <div class="action-card-image">🛡️</div>
+        <div class="action-card-body">
+          <h3>Stay Safe First</h3>
+          <p>Your safety is the priority. Move away from danger, get to a public place, and don't confront the perpetrator alone.</p>
+          <span class="more-link">More &nbsp; →</span>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="action-card reveal delay-2" onclick="openModal('modal2')">
+        <div class="action-card-image">📢</div>
+        <div class="action-card-body">
+          <h3>Report It</h3>
+          <p>Call 999 for emergencies, 101 for non-emergencies, or report confidentially via the True Vision website without contacting police directly.</p>
+          <span class="more-link">More &nbsp; →</span>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="action-card reveal delay-3" onclick="openModal('modal3')">
+        <div class="action-card-image">🤝</div>
+        <div class="action-card-body">
+          <h3>Seek Support</h3>
+          <p>Free, confidential support is available from local community groups, Victim Support, and the council's hate crime team.</p>
+          <span class="more-link">More &nbsp; →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5 · RECOGNISE · STAND · RIGHTS
+  ============================================================ -->
+  <section id="awareness">
+    <div class="awareness-inner">
+      <!-- Left: real embedded tweet -->
+      <div class="awareness-social reveal-left">
+        <div class="tweet-wrap">
+          <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true">
+            <p lang="en" dir="ltr">
+              Hate crime doesn&#39;t always include physical violence. Using offensive language
+              towards someone because of who they are is also a crime. If you&#39;ve been a victim,
+              or witnessed a hate crime, please report it so we can help 👉
+              <a href="https://t.co/CY41bEQhUZ">met.police.uk/advice/…</a>
+              <a href="https://twitter.com/hashtag/NoPlaceForHate">#NoPlaceForHate</a>
+              <a href="https://twitter.com/hashtag/WeStandTogether">#WeStandTogether</a>
+            </p>
+            &mdash; Metropolitan Police (@metpoliceuk)
+            <a href="https://twitter.com/metpoliceuk/status/1184740832705835008">October 17, 2019</a>
+          </blockquote>
+          <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        </div>
+      </div>
+
+      <!-- Right: three awareness points -->
+      <div class="awareness-points reveal-right">
+        <div class="section-title">
+          <span class="eyebrow">Awareness · Know Your Rights</span>
+          <h2>Recognise, Stand, and Know</h2>
+        </div>
+
+        <div class="awareness-point">
+          <div class="point-icon">⚠️</div>
+          <div>
+            <h3>Recognise the Signs</h3>
+            <p>Verbal abuse, graffiti, online harassment, physical threats — hate crime takes many forms. Knowing the signs helps you identify and report it early before it escalates.</p>
+          </div>
+        </div>
+
+        <div class="awareness-point">
+          <div class="point-icon">🤝</div>
+          <div>
+            <h3>Stand with Others</h3>
+            <p>Being a bystander who speaks up can make a huge difference. Standing in solidarity with victims reduces harm and sends a clear message that hate has no place in our community.</p>
+          </div>
+        </div>
+
+        <div class="awareness-point">
+          <div class="point-icon">⚖️</div>
+          <div>
+            <h3>Know Your Rights</h3>
+            <p>As a victim or witness, you have the right to report, the right to support, and the right to remain anonymous. Police take hate crime seriously — you will be heard.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6 · REAL VOICES
+  ============================================================ -->
+  <section id="voices">
+    <div class="section-title centered reveal">
+      <span class="eyebrow">Real Voices · Community Stories</span>
+      <h2>Real Voices</h2>
+      <p>Anonymised accounts based on real types of hate crime reported in Blackburn with Darwen and Lancashire. Names have been changed to protect identities.</p>
+    </div>
+
+    <div class="voices-grid">
+      <div class="voice-card reveal delay-1">
+        <p class="voice-quote">
+          "I was walking through Blackburn town centre when a group of men
+          shouted racial slurs at me and spat in my direction. I'd never reported
+          anything before but a friend told me about True Vision. I reported it
+          anonymously and Lancashire Police followed it up. I wasn't alone."
+        </p>
+        <div class="voice-author">
+          <div class="voice-avatar">👤</div>
+          <div class="voice-author-info">
+            <strong>Tariq, 24</strong>
+            <small>Name changed · Blackburn Town Centre · Racial hate crime</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="voice-card reveal delay-2">
+        <p class="voice-quote">
+          "Someone graffitied an Islamophobic slur on our mosque's wall overnight.
+          The whole community was shaken. We reported it to 101 and the council's
+          hate crime team responded within days — they arranged a clean-up and
+          a community liaison officer came to speak with us directly."
+        </p>
+        <div class="voice-author">
+          <div class="voice-avatar">👤</div>
+          <div class="voice-author-info">
+            <strong>Yusuf, 38</strong>
+            <small>Name changed · Darwen · Religious hate crime</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="voice-card reveal delay-3">
+        <p class="voice-quote">
+          "I was getting hateful messages online calling me slurs because of my
+          sexuality. I didn't think it counted as a real crime. A teacher at my
+          college told me online harassment motivated by who you are is a hate
+          crime. I reported it and the messages stopped."
+        </p>
+        <div class="voice-author">
+          <div class="voice-avatar">👤</div>
+          <div class="voice-author-info">
+            <strong>Jamie, 17</strong>
+            <small>Name changed · Blackburn College student · Online hate crime</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA — TAKE THE NEXT STEP TODAY
+  ============================================================ -->
+  <section id="cta">
+    <h2 class="reveal">Take the Next Step Today!</h2>
+    <p class="reveal delay-1">
+      Whether you've experienced hate crime, witnessed it, or simply want to
+      learn more — you can make a difference right now.
+    </p>
+    <div class="btn-group reveal delay-2">
+      <a href="tel:999"  class="btn btn-primary">📞 Emergency: 999</a>
+      <a href="tel:101"  class="btn btn-secondary">📞 Report: 101</a>
+      <a href="https://www.report-it.org.uk" target="_blank" class="btn btn-danger">Report Online →</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="footer-top">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <h3>StopHate BwD</h3>
+        <p>
+          A hate crime awareness website for Blackburn with Darwen.
+          Created by <strong>Ahmed Muhammad Asif</strong>, age 17.
+          BTEC Level 3 IT · Unit 6: Website Development · Assignment 2.
+          Blackburn College, 2026.
+        </p>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/amdxvv" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram @amdxvvv">📸</a>
+          <div class="social-icon" title="Twitter / X">🐦</div>
+          <div class="social-icon" title="Facebook">👥</div>
+          <div class="social-icon" title="TikTok">🎵</div>
+        </div>
+      </div>
+
+      <!-- Nav columns -->
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Hate Crime</a></li>
+          <li><a href="#local">Local Info</a></li>
+          <li><a href="#action">Resources</a></li>
+          <li><a href="#voices">Community</a></li>
+          <li><a href="#cta">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="https://www.victimsupport.org.uk" target="_blank">Victim Support</a></li>
+          <li><a href="https://www.report-it.org.uk"     target="_blank">True Vision</a></li>
+          <li><a href="https://www.blackburn.gov.uk"     target="_blank">BwD Council</a></li>
+          <li><a href="https://www.lancashire.police.uk" target="_blank">Lancashire Police</a></li>
+          <li><a href="tel:116123">Samaritans: 116 123</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+      <div>
+        <h3>Stay Informed</h3>
+        <p>Sign up for updates on local hate crime awareness events and news.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn btn-danger">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 StopHate BwD · All rights reserved</span>
+      <span>Ahmed Muhammad Asif · Age 17 · BTEC Level 3 IT · Unit 6 Website Development · Assignment 2 · Blackburn College 2026</span>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP
+  ============================================================ -->
+  <button id="back-top" onclick="scrollToTop()" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- ============================================================
+       MODALS
+  ============================================================ -->
+
+  <!-- Video modal -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('videoModal')" aria-label="Close">✕</button>
+      <h3>🎬 Hate Crime Awareness Video</h3>
+      <p>
+        This video would feature local young people, community leaders, and
+        police from Blackburn with Darwen talking about their experiences with
+        hate crime and what action you can take.
+      </p>
+      <p style="opacity:0.6;font-size:0.9rem;margin-bottom:28px;">
+        Placeholder — replace with an embedded YouTube or local video link.
+      </p>
+      <a href="#about" class="btn btn-danger" onclick="closeModal('videoModal')">Read the Facts Instead →</a>
+    </div>
+  </div>
+
+  <!-- Modal 1 · Stay Safe -->
+  <div class="modal-overlay" id="modal1">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('modal1')" aria-label="Close">✕</button>
+      <h3>🛡️ Stay Safe First</h3>
+      <p>
+        If you are in immediate danger, call <strong>999</strong> right away.
+        Do not attempt to confront the perpetrator. Move to a well-lit, public area,
+        enter a nearby shop or building, and stay calm.
+      </p>
+      <p>
+        If you can, note down what the perpetrator looked like, what time it was,
+        and any witnesses — this will help the police investigation.
+      </p>
+      <a href="tel:999" class="btn btn-danger">📞 Call 999 Now</a>
+    </div>
+  </div>
+
+  <!-- Modal 2 · Report It -->
+  <div class="modal-overlay" id="modal2">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('modal2')" aria-label="Close">✕</button>
+      <h3>📢 How To Report</h3>
+      <p>
+        <strong>Emergency:</strong> Call 999 if the crime is happening now or you are in danger.
+      </p>
+      <p>
+        <strong>Non-emergency:</strong> Call 101 to report to Lancashire Police.
+      </p>
+      <p>
+        <strong>Online (anonymous):</strong> Use
+        <a href="https://www.report-it.org.uk" target="_blank" style="color:var(--flamingo)">
+          True Vision
+        </a> — you do not have to give your name.
+      </p>
+      <a href="https://www.report-it.org.uk" target="_blank" class="btn btn-danger mt-40">Report Online →</a>
+    </div>
+  </div>
+
+  <!-- Modal 3 · Seek Support -->
+  <div class="modal-overlay" id="modal3">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('modal3')" aria-label="Close">✕</button>
+      <h3>🤝 Where To Get Support</h3>
+      <p>
+        <strong>Victim Support:</strong> Free, confidential help for victims and witnesses of any crime.
+        Call <strong>08 08 16 89 111</strong>.
+      </p>
+      <p>
+        <strong>BwD Council Hate Crime Team:</strong> Local specialists who understand our community.
+      </p>
+      <p>
+        <strong>Lancashire Police Hate Crime Unit:</strong> Dedicated officers trained in supporting hate crime victims.
+      </p>
+      <a href="https://www.victimsupport.org.uk" target="_blank" class="btn btn-danger mt-40">Visit Victim Support →</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    /* ── Navbar scroll effect ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+      document.getElementById('back-top').classList.toggle('show', window.scrollY > 400);
+    });
+
+    /* ── Back to top ── */
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ── Hamburger / mobile menu ── */
+    const hamburger  = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+    function closeMobileMenu() {
+      hamburger.classList.remove('active');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    /* ── Scroll reveal ── */
+    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+    /* ── Modal open / close ── */
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    // Close on overlay click
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', e => {
+        if (e.target === overlay) closeModal(overlay.id);
+      });
+    });
+    // Close on Escape key
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-overlay.open').forEach(m => closeModal(m.id));
+        closeMobileMenu();
+      }
+    });
+
+    /* ── Newsletter submit ── */
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      const btn   = e.target.querySelector('button');
+      btn.textContent = '✓ Subscribed!';
+      btn.style.background = '#2a7a3b';
+      input.value = '';
+      input.disabled = true;
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Subscribe';
+        btn.style.background = '';
+        input.disabled = false;
+        btn.disabled = false;
+      }, 4000);
+    }
+
+    /* ── Active nav link highlight on scroll ── */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 120) current = s.id;
+      });
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === `#${current}`
+          ? 'var(--flamingo)'
+          : '';
+      });
+    });
+  </script>
+</body>
+</html>
